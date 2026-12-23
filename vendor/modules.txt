@@ -51,7 +51,7 @@ github.com/godbus/dbus/v5
 # github.com/google/go-github/v74 v74.0.0
 ## explicit; go 1.23.0
 github.com/google/go-github/v74/github
-# github.com/google/go-github/v91 v91.0.0
+# github.com/google/go-github/v94 v94.0.0
 ## explicit; go 1.26.0
 # github.com/google/go-querystring v1.2.0
 ## explicit; go 1.13
@@ -149,7 +149,7 @@ golang.org/x/crypto/internal/poly1305
 golang.org/x/crypto/nacl/box
 golang.org/x/crypto/nacl/secretbox
 golang.org/x/crypto/salsa20/salsa
-# golang.org/x/oauth2 v0.37.0
+# golang.org/x/oauth2 v0.38.0
 ## explicit; go 1.26.0
 golang.org/x/oauth2
 golang.org/x/oauth2/internal
